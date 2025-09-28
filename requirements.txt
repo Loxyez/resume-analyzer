@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pdfplumber
+pytesseract
+pillow
+spacy
+scikit-learn
+language-tool-python
